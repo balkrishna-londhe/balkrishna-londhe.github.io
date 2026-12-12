@@ -4,14 +4,79 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Senior DevOps & Cloud Engineer with 8 years of experience in AWS, Kubernetes, Terraform, and CI/CD automation.">
+  <meta name="keywords" content="DevOps, Cloud Engineer, AWS, Kubernetes, Terraform, CI/CD, Platform Engineering">
+  <meta name="author" content="Balkrishna Londhe">
+  <meta property="og:title" content="Balkrishna Londhe | Senior DevOps Engineer">
+  <meta property="og:description" content="Senior DevOps & Cloud Engineer with 8 years of experience in AWS, Kubernetes, Terraform, and CI/CD automation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://balkrishna-londhe.github.io">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Balkrishna Londhe | Senior DevOps Engineer">
+  <meta name="twitter:description" content="Senior DevOps & Cloud Engineer with 8 years of experience in AWS, Kubernetes, Terraform, and CI/CD automation.">
+  <link rel="canonical" href="https://balkrishna-londhe.github.io/">
   <title>Balkrishna Londhe | Senior DevOps Engineer</title>
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
   <link href="css/bootstrap.min.css" rel="stylesheet">
   <link href="css/styles.css" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Balkrishna Londhe",
+    "url": "https://balkrishna-londhe.github.io",
+    "jobTitle": "Senior DevOps & Cloud Engineer",
+    "description": "Senior DevOps & Cloud Engineer with 8 years of experience in AWS, Kubernetes, Terraform, and CI/CD automation",
+    "sameAs": [
+      "https://github.com/balkrishna-londhe",
+      "https://www.linkedin.com/in/balkrishna-londhe",
+      "https://www.credly.com/users/balkrishna-londhe",
+      "https://instagram.com/the_bk17"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Career",
+      "email": "londhebalkrishna@gmail.com",
+      "telephone": "+919325877900"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "LTM",
+      "jobTitle": "Senior DevOps & Cloud Engineer"
+    }
+  }
+  </script>
   <style>
+    .skip-link:focus { position: static; padding: 10px; background: #0f172a; color: #fff; text-decoration: none; z-index: 1000; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0f172a; color: #fff; }
+      .container, .card-title { color: #0f172a; }
+      .bg-soft { background: linear-gradient(180deg, #1a2a3a 0%, #0f172a 100%); }
+      .about-card, .project-card, .skill-card, .award-card, .education-card, .cert-card, .experience-card, .stat-card {
+        background: #1e293b; color: #e2e8f0;
+      }
+      .card-title { color: #fff; }
+      .subtle, .timeline-note { color: #cbd5e1; }
+      .metric-item { background: #0f172a; }
+      .focus-card { background: linear-gradient(180deg, #1e293b 0%, #172033 100%); border-color: #334155; }
+      .tech-chip { background: #334155; color: #e2e8f0; }
+      .skill-tag { background: #fff; color: #0f172a; }
+      #experience .background-alt, #certificates .background-alt, #honors .background-alt { background: #0a1628; }
+      footer { background: #0f172a; color: #cbd5e1; }
+      a { color: #60a5fa; }
+      a:visited { color: #a78bfa; }
+    }
+    header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; }
+    #menu.active { display: block; }
+    #to-top-visible { opacity: 1; pointer-events: auto; }
+    #to-top-hidden { opacity: 0; pointer-events: none; }
+    body { transition: background 0.3s ease, color 0.3s ease; }
     html { scroll-behavior: smooth; }
     body { line-height: 1.65; background: #f8fafc; }
     h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
@@ -112,12 +177,29 @@
       justify-content: center;
       border-radius: 999px;
       padding: 12px 18px;
+      min-height: 44px;
+      min-width: 44px;
       box-shadow: 0 10px 28px rgba(15,23,42,0.22);
-      transition: transform .2s ease, box-shadow .2s ease;
+      transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease;
+      background-color: rgba(255,255,255,0.95);
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      font-size: 14px;
     }
     #lead-content .btn-rounded-white:hover {
       transform: translateY(-2px);
       box-shadow: 0 16px 32px rgba(15,23,42,0.28);
+      background-color: #fff;
+    }
+    #lead-content .btn-rounded-white:focus {
+      outline: 2px solid rgba(255,255,255,0.5);
+      outline-offset: 2px;
+    }
+    #lead-content .btn-rounded-white:active {
+      transform: translateY(0px);
     }
     .hero-badges {
       margin: 22px 0 0;
@@ -259,36 +341,41 @@
       .experience-header { flex-direction: column; }
       .experience-card { padding: 20px; }
       #lead-content { padding: 36px 20px 28px; }
+      .hero-actions { gap: 10px; flex-direction: column; align-items: stretch; }
+      #lead-content .btn-rounded-white { padding: 12px 14px; font-size: 14px; width: 100%; }
+      header { position: static; }
     }
   </style>
 </head>
 <body>
-  <div id="mobile-menu-open" class="shadow-large"><i class="fa fa-bars" aria-hidden="true"></i></div>
+  <a href="#lead" class="skip-link" style="position: absolute; left: -9999px; z-index: 999;">Skip to main content</a>
+  <div id="mobile-menu-open" class="shadow-large" role="button" aria-label="Open navigation menu" tabindex="0"><i class="fa fa-bars" aria-hidden="true"></i></div>
 
-  <header>
-    <div id="mobile-menu-close"><span>Close</span> <i class="fa fa-times" aria-hidden="true"></i></div>
-    <ul id="menu" class="shadow">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#certificates">Certifications</a></li>
-      <li><a href="#honors">Honors & awards</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#publications">Publications</a></li>
+  <header role="navigation" aria-label="Main navigation">
+    <div id="mobile-menu-close" role="button" aria-label="Close navigation menu" tabindex="0"><span>Close</span> <i class="fa fa-times" aria-hidden="true"></i></div>
+    <ul id="menu" class="shadow" role="menubar">
+      <li role="none"><a href="#about" role="menuitem">About</a></li>
+      <li role="none"><a href="#experience" role="menuitem">Experience</a></li>
+      <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+      <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+      <li role="none"><a href="#certificates" role="menuitem">Certifications</a></li>
+      <li role="none"><a href="#honors" role="menuitem">Honors & awards</a></li>
+      <li role="none"><a href="#education" role="menuitem">Education</a></li>
+      <li role="none"><a href="#publications" role="menuitem">Publications</a></li>
+      <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
     </ul>
   </header>
 
-  <div id="lead">
+  <div id="lead" role="main" aria-label="Hero section with introduction">
     <div id="lead-content" class="fade-up">
       <div class="hero-kicker">Open to DevOps Engineering roles</div>
       <h1>Balkrishna Londhe</h1>
       <h2><b>Senior DevOps & Cloud Engineer</b></h2>
       <p class="hero-subtitle">AWS | Kubernetes and EKS | Terraform | CI/CD Automation | Platform Engineering | 8 YOE | Ex-IBM</p>
-      <div class="hero-actions">
-        <a href="images/Balkrishna_Londhe_DevOps_Engineer.pdf" download class="btn-rounded-white">Download Resume</a>
-        <a href="mailto:londhebalkrishna@gmail.com?subject=DevOps%20Opportunity" class="btn-rounded-white">Contact Me</a>
-        <a href="#projects" class="btn-rounded-white">View Projects</a>
+      <div class="hero-actions" role="group" aria-label="Quick actions">
+        <a href="images/Balkrishna_Londhe_DevOps_Engineer.pdf" download class="btn-rounded-white" aria-label="Download resume as PDF">Download Resume</a>
+        <a href="mailto:londhebalkrishna@gmail.com?subject=DevOps%20Opportunity" class="btn-rounded-white" aria-label="Send email to Balkrishna">Contact Me</a>
+        <a href="#projects" class="btn-rounded-white" aria-label="Scroll to projects section">View Projects</a>
       </div>
       <ul class="hero-badges">
         <li><i class="fa fa-cloud"></i>AWS</li>
@@ -305,7 +392,7 @@
       </div>
     </div>
     <div id="lead-overlay"></div>
-    <div id="lead-down"><span><i class="fa fa-chevron-down" aria-hidden="true"></i></span></div>
+    <div id="lead-down" role="button" aria-label="Scroll down to next section" tabindex="0"><span><i class="fa fa-chevron-down" aria-hidden="true"></i></span></div>
   </div>
 
   <div id="about" class="bg-soft">
@@ -519,25 +606,25 @@
         <div class="cert-card fade-up">
           <h3 class="card-title"><i class="fa fa-certificate"></i>DevOps & Cloud Certifications</h3>
           <ul class="compact-list cert-links">
-            <li><a href="images/Certificates/AWS%20Certified%20Cloud%20Practitioner%20certificate.jpg" target="_blank" rel="noopener noreferrer">AWS Certified Cloud Practitioner</a></li>
-            <li><a href="images/Certificates/Azure%20Fundamentals%20AZ-900.jpg" target="_blank" rel="noopener noreferrer">Microsoft Certified: Azure Fundamentals</a></li>
-            <li><a href="images/Certificates/CI-CD-1.jpg" target="_blank" rel="noopener noreferrer">IBM Cloud Private - CI/CD Pipelines</a></li>
-            <li><a href="images/Certificates/DevOps%20for%20DevOps%20Project%20Team%20Members.jpg" target="_blank" rel="noopener noreferrer">DevOps for DevOps Project Team Members</a></li>
-            <li><a href="images/Certificates/DevSecOps_Essentials.jpg" target="_blank" rel="noopener noreferrer">DevSecOps Essentials</a></li>
-            <li><a href="images/Certificates/GITLab%20introduction.jpg" target="_blank" rel="noopener noreferrer">GitLab Introduction</a></li>
-            <li><a href="images/Certificates/Hands-On%20Auto%20DevOps%20with%20GitLab%20CI.jpg" target="_blank" rel="noopener noreferrer">Hands-On Auto DevOps with GitLab CI</a></li>
-            <li><a href="images/Certificates/Beyond_the_Basics__Istio_and_IBM_Cloud_Kubernetes_Service.jpg" target="_blank" rel="noopener noreferrer">Beyond the Basics: Istio and IBM Cloud Kubernetes Service</a></li>
-            <li><a href="images/Certificates/Containers__K8s_and_Istio_on_IBM_Cloud.jpg" target="_blank" rel="noopener noreferrer">Containers, K8s, and Istio on IBM Cloud</a></li>
-            <li><a href="images/Certificates/IBM_Cloud_Kubernetes_Service.jpg" target="_blank" rel="noopener noreferrer">IBM Cloud Kubernetes Service</a></li>
-            <li><a href="images/Certificates/Docker_Essentials__A_Developer_Introduction.jpg" target="_blank" rel="noopener noreferrer">Docker Essentials: A Developer Introduction</a></li>
-            <li><a href="images/Certificates/Getting_started_with_Microservices_with_Istio_and_IBM_Cloud_Kubernetes_Service.jpg" target="_blank" rel="noopener noreferrer">Getting started with Microservices with Istio and IBM Cloud Kubernetes Service</a></li>
-            <li><a href="images/Certificates/Get_started_with_Kubernetes_and_IBM_Cloud_Container_Service.jpg" target="_blank" rel="noopener noreferrer">Get started with Kubernetes and IBM Cloud Container Service</a></li>
-            <li><a href="images/Certificates/IBM_Cloud_Essentials.jpg" target="_blank" rel="noopener noreferrer">IBM Cloud Essentials</a></li>
-            <li><a href="images/Certificates/IBM_Garage_Methodology_Explorer.jpg" target="_blank" rel="noopener noreferrer">IBM Garage Methodology Explorer</a></li>
-            <li><a href="images/Certificates/Enterprise_Design_Thinking_Co-Creator.jpg" target="_blank" rel="noopener noreferrer">Enterprise Design Thinking Co-Creator</a></li>
-            <li><a href="images/Certificates/Enterprise_Design_Thinking_Practitioner.jpg" target="_blank" rel="noopener noreferrer">Enterprise Design Thinking Practitioner</a></li>
-            <li><a href="images/Certificates/IBM_Automation__Compass.jpg" target="_blank" rel="noopener noreferrer">IBM Automation Essentials</a></li>
-            <li><a href="images/Certificates/Cognitive_Practitioner.jpg" target="_blank" rel="noopener noreferrer">Cognitive Practitioner</a></li>
+            <li><a href="images/Certificates/AWS%20Certified%20Cloud%20Practitioner%20certificate.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">AWS Certified Cloud Practitioner</a></li>
+            <li><a href="images/Certificates/Azure%20Fundamentals%20AZ-900.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Microsoft Certified: Azure Fundamentals</a></li>
+            <li><a href="images/Certificates/CI-CD-1.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">IBM Cloud Private - CI/CD Pipelines</a></li>
+            <li><a href="images/Certificates/DevOps%20for%20DevOps%20Project%20Team%20Members.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">DevOps for DevOps Project Team Members</a></li>
+            <li><a href="images/Certificates/DevSecOps_Essentials.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">DevSecOps Essentials</a></li>
+            <li><a href="images/Certificates/GITLab%20introduction.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">GitLab Introduction</a></li>
+            <li><a href="images/Certificates/Hands-On%20Auto%20DevOps%20with%20GitLab%20CI.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Hands-On Auto DevOps with GitLab CI</a></li>
+            <li><a href="images/Certificates/Beyond_the_Basics__Istio_and_IBM_Cloud_Kubernetes_Service.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Beyond the Basics: Istio and IBM Cloud Kubernetes Service</a></li>
+            <li><a href="images/Certificates/Containers__K8s_and_Istio_on_IBM_Cloud.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Containers, K8s, and Istio on IBM Cloud</a></li>
+            <li><a href="images/Certificates/IBM_Cloud_Kubernetes_Service.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">IBM Cloud Kubernetes Service</a></li>
+            <li><a href="images/Certificates/Docker_Essentials__A_Developer_Introduction.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Docker Essentials: A Developer Introduction</a></li>
+            <li><a href="images/Certificates/Getting_started_with_Microservices_with_Istio_and_IBM_Cloud_Kubernetes_Service.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Getting started with Microservices with Istio and IBM Cloud Kubernetes Service</a></li>
+            <li><a href="images/Certificates/Get_started_with_Kubernetes_and_IBM_Cloud_Container_Service.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Get started with Kubernetes and IBM Cloud Container Service</a></li>
+            <li><a href="images/Certificates/IBM_Cloud_Essentials.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">IBM Cloud Essentials</a></li>
+            <li><a href="images/Certificates/IBM_Garage_Methodology_Explorer.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">IBM Garage Methodology Explorer</a></li>
+            <li><a href="images/Certificates/Enterprise_Design_Thinking_Co-Creator.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Enterprise Design Thinking Co-Creator</a></li>
+            <li><a href="images/Certificates/Enterprise_Design_Thinking_Practitioner.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Enterprise Design Thinking Practitioner</a></li>
+            <li><a href="images/Certificates/IBM_Automation__Compass.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">IBM Automation Essentials</a></li>
+            <li><a href="images/Certificates/Cognitive_Practitioner.jpg" target="_blank" rel="noopener noreferrer" loading="lazy">Cognitive Practitioner</a></li>
           </ul>
         </div>
         <div class="cert-card fade-up delay-1">
@@ -552,7 +639,7 @@
             <li>Selected portfolio credentials available on request</li>
           </ul>
         </div>
-              </div>
+      </div>
     </div>
   </div>
 
@@ -640,19 +727,33 @@
     </div>
   </div>
 
-  <footer>
+  <div id="contact" class="background-alt" style="padding: 60px 15px; text-align: center;">
+    <div class="container">
+      <h2 class="heading"><b>Get In Touch</b></h2>
+      <p style="max-width: 600px; margin: 0 auto 30px; color: #64748b;">Have a question or opportunity? Feel free to reach out using the form below or contact me directly.</p>
+      <form id="contact-form" style="max-width: 500px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 22px; box-shadow: 0 10px 30px rgba(16, 24, 40, 0.10);">
+        <input type="text" name="name" placeholder="Your Name" required style="display: block; width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #e2e8f0; margin-bottom: 15px; font-size: 14px;">
+        <input type="email" name="email" placeholder="Your Email" required style="display: block; width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #e2e8f0; margin-bottom: 15px; font-size: 14px;">
+        <textarea name="message" placeholder="Your Message" rows="5" required style="display: block; width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #e2e8f0; margin-bottom: 15px; font-family: 'Lato', sans-serif; font-size: 14px; resize: vertical;"></textarea>
+        <button type="submit" style="display: block; width: 100%; background: #3b82f6; color: #fff; padding: 12px; border-radius: 999px; border: none; font-weight: 700; cursor: pointer; transition: all .2s ease; min-height: 44px;" onmouseover="this.style.background='#2563eb'; this.style.transform='translateY(-2px)';" onmouseout="this.style.background='#3b82f6'; this.style.transform='translateY(0)';">Send Message</button>
+      </form>
+      <p style="margin-top: 20px; color: #64748b; font-size: 14px;">Or email me directly at <a href="mailto:londhebalkrishna@gmail.com" style="color: #3b82f6; text-decoration: none; font-weight: 600;">londhebalkrishna@gmail.com</a></p>
+    </div>
+  </div>
+
+  <footer role="contentinfo" aria-label="Footer">
     <div class="container">
       <div class="row">
         <div class="col-sm-5 copyright">Copyright &copy; 2026 Balkrishna Atmaram Londhe</div>
-        <div class="col-sm-2 top"><span id="to-top"><i class="fa fa-chevron-up" aria-hidden="true"></i></span></div>
+        <div class="col-sm-2 top"><span id="to-top" role="button" aria-label="Scroll to top" tabindex="0"><i class="fa fa-chevron-up" aria-hidden="true"></i></span></div>
         <div class="col-sm-5 social">
-          <ul>
-            <li><a href="https://github.com/balkrishna-londhe" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i></a></li>
-            <li><a href="https://wa.me/919325877900" target="_blank" rel="noopener noreferrer"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
-            <li><a href="https://www.linkedin.com/in/balkrishna-londhe" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
-            <li><a href="https://www.credly.com/users/balkrishna-londhe" target="_blank" rel="noopener noreferrer"><i class="fa fa-star-o" aria-hidden="true"></i></a></li>
-            <li><a href="https://instagram.com/the_bk17" target="_blank" rel="noopener noreferrer"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
-            <li><a href="tel:+919325877900" target="_blank" rel="noopener noreferrer"><i class="fa fa-mobile-phone" aria-hidden="true"></i></a></li>
+          <ul aria-label="Social media links">
+            <li><a href="https://github.com/balkrishna-londhe" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+            <li><a href="https://wa.me/919325877900" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/balkrishna-londhe" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.credly.com/users/balkrishna-londhe" target="_blank" rel="noopener noreferrer" aria-label="Credly credentials"><i class="fa fa-star-o" aria-hidden="true"></i></a></li>
+            <li><a href="https://instagram.com/the_bk17" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="tel:+919325877900" aria-label="Call phone number"><i class="fa fa-mobile-phone" aria-hidden="true"></i></a></li>
           </ul>
         </div>
       </div>
@@ -660,6 +761,45 @@
   </footer>
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script>
+    // Smooth scroll polyfill for older browsers
+    if (!('scrollBehavior' in document.documentElement.style)) {
+      var sheet = document.createElement('style');
+      sheet.textContent = 'html { scroll-behavior: auto !important; }';
+      document.head.appendChild(sheet);
+    }
+
+    // Smart back-to-top button visibility
+    var toTopBtn = document.getElementById('to-top');
+    if (toTopBtn) {
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          toTopBtn.style.opacity = '1';
+          toTopBtn.style.pointerEvents = 'auto';
+        } else {
+          toTopBtn.style.opacity = '0';
+          toTopBtn.style.pointerEvents = 'none';
+        }
+      });
+      toTopBtn.style.transition = 'opacity 0.3s ease';
+      toTopBtn.style.opacity = '0';
+      toTopBtn.style.pointerEvents = 'none';
+    }
+
+    // Contact form handler
+    var contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        var name = this.name.value;
+        var email = this.email.value;
+        var message = this.message.value;
+        var subject = 'Portfolio Contact: ' + name;
+        var body = 'Name: ' + name + '%0AEmail: ' + email + '%0A%0AMessage:%0A' + message;
+        window.location.href = 'mailto:londhebalkrishna@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + body;
+      });
+    }
+  </script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       const counters = document.querySelectorAll('.counter');
